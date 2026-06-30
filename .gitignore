@@ -1,0 +1,106 @@
+node_modules
+dist
+build
+.env
+.DS_Store
+coverage
+# =========================
+# Dependencies
+# =========================
+node_modules/
+.pnpm-store/
+
+# =========================
+# Build Outputs
+# =========================
+dist/
+build/
+coverage/
+.out/
+.next/
+.vite/
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Python
+# =========================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# =========================
+# Firebase
+# =========================
+.firebase/
+firebase-debug.log
+
+# =========================
+# Database
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Turbo / Nx (if added later)
+# =========================
+.turbo/
+.nx/
+
+# =========================
+# Docker
+# =========================
+.docker/
+
+# =========================
+# Package Managers
+# =========================
+package-lock.json
+yarn.lock
+
+# Keep pnpm lockfile
+!pnpm-lock.yaml

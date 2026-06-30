@@ -1,0 +1,26 @@
+{
+  "name": "hyderabad-grooming-marketplace",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+"dev": "concurrently -k \"pnpm --filter @hgm/api dev\" \"pnpm --filter @hgm/web dev\"",
+"dev:api": "pnpm --filter @hgm/api dev",
+"dev:web": "pnpm --filter @hgm/web dev",
+"build": "pnpm --filter @hgm/shared build && pnpm --filter @hgm/api build && pnpm --filter @hgm/web build",
+    "build": "npm run build:shared && npm run build:api && npm run build:web",
+    "build:shared": "npm --workspace @hgm/shared run build",
+    "build:api": "npm --workspace @hgm/api run build",
+    "build:web": "npm --workspace @hgm/web run build",
+    "typecheck": "npm run typecheck:shared && npm run typecheck:api && npm run typecheck:web",
+    "typecheck:shared": "npm --workspace @hgm/shared run typecheck",
+    "typecheck:api": "npm --workspace @hgm/api run typecheck",
+    "typecheck:web": "npm --workspace @hgm/web run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
